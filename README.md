@@ -11,5 +11,7 @@ A full-stack blog application built with Node.js and Express.
 Node.js · Express.js · EJS · CSS
 
 ## Run locally
+```
 npm install
 node index.js
+```
